@@ -1,7 +1,7 @@
 import { APP_ROUTES } from "@/constants/routes/routes";
+import "@/global.css";
 import { Link } from "expo-router";
 import { Text, View } from "react-native";
-import "../global.css";
 
 export default function App() {
   return (
@@ -12,19 +12,19 @@ export default function App() {
 
       <Link
         href={"/onboarding"}
-        className="mt-4 rounded p-4 text-white ext-lg bg-black"
+        className="mt-4 rounded p-4 text-white text-lg bg-black"
       >
         onboarding
       </Link>
       <Link
         href={APP_ROUTES.SIGN_UP as any}
-        className="mt-4 rounded p-4 text-white ext-lg bg-black"
+        className="mt-4 rounded p-4 text-white text-lg bg-black"
       >
         SignUp
       </Link>
       <Link
         href={APP_ROUTES.SIGN_IN as any}
-        className="mt-4 rounded p-4 text-white ext-lg bg-black"
+        className="mt-4 rounded p-4 text-white text-lg bg-black"
       >
         SignIn
       </Link>
