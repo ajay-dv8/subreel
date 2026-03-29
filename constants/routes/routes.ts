@@ -1,5 +1,5 @@
 export const APP_ROUTES = {
-  HOME: `/(tabs)/index`,
+  HOME: `/`,
   ONBOARDING: `/onboarding`,
   SIGN_IN: `/(auth)/sign-in`,
   SIGN_UP: `/(auth)/sign-up`,
