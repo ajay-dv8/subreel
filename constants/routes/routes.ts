@@ -1,9 +1,13 @@
 export const APP_ROUTES = {
   HOME: `/`,
   ONBOARDING: `/onboarding`,
+  // SUBSCRIPTION_DETAILS: `/subscriptions/[id]`,
+
+  // AUTH ROUTES
   SIGN_IN: `/(auth)/sign-in`,
   SIGN_UP: `/(auth)/sign-up`,
 
+  // TAB ROUTES
   INSIGHTS: `/(tabs)/insights`,
   PROFILE: `/(tabs)/profile`,
   SETTINGS: `/(tabs)/settings`,
